@@ -34,10 +34,6 @@ the CoinGecko REST API to display cryptocurrency market data.
 
 ## Project Structure
 
-Update this section to match your actual files.
-
-Example, if you have separated the code:
-
 - `index.html` — Dashboard structure
 - `style.css` — Styling and responsive layout
 - `script.js` — API requests and interactive features
