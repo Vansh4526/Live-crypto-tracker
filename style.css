@@ -5,15 +5,15 @@
       --bg2:       #0e101a;
       --bg3:       #161925;
       --border:    #1e2235;
-      --border2:   #2a2f4a;
+      --border2:   #03071e;
       --text:      #e8eaf6;
-      --muted:     #6b7099;
-      --accent:    #6c63ff;
-      --accent2:   #9b94ff;
+      --muted:     #d9c4a8;
+      --accent:    #de464b;
+      --accent2:   #d00000;
       --green:     #00e5a0;
-      --green-bg:  rgba(0,229,160,0.08);
+      --green-bg:  rgba(0, 2, 1, 0.08);
       --red:       #ff4d6d;
-      --red-bg:    rgba(255,77,109,0.08);
+      --red-bg:    rgba(159, 10, 37, 0.08);
       --gold:      #ffb347;
       --mono:      'Space Mono', monospace;
       --sans:      'Syne', sans-serif;
@@ -105,6 +105,7 @@
 
     /* ── STATS BAR ── */
     .stats-bar {
+      font-family: Georgia, 'Times New Roman', Times, serif;
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       gap: 1rem;
