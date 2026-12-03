@@ -3,17 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CryptoLive — Real-Time Market Tracker</title>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&display=swap"
-      rel="stylesheet"
-    />
+    <title>CryptoLive | Real-Time Market Tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cantarell:ital,wght@0,400;0,700;1,400;1,700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=League+Spartan:wght@100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css" />
-    <link rel="icon" type="image/png" href="/LOGO/favicon-96x96.png" sizes="96x96" />
+    <!-- <link rel="icon" type="image/png" href="/LOGO/favicon-96x96.png" sizes="96x96" />
     <link rel="icon" type="image/svg+xml" href="/LOGO/favicon.svg" />
     <link rel="shortcut icon" href="/LOGO/favicon.ico" />
     <link rel="apple-touch-icon" sizes="180x180" href="/LOGO/apple-touch-icon.png" />
-    <link rel="manifest" href="/LOGO/site.webmanifest" />
+    <link rel="manifest" href="/LOGO/site.webmanifest" /> -->
     <script src="script.js" defer></script>
   </head>
   <body>
@@ -34,12 +33,12 @@
       <!-- STATS BAR -->
       <div class="stats-bar" id="stats-bar">
         <div class="stat-card">
-          <div class="stat-label">Global Mkt Cap</div>
+          <div class="stat-label">Global Market Cap</div>
           <div class="stat-value" id="stat-mcap">—</div>
           <div class="stat-sub">Total market capitalization</div>
         </div>
         <div class="stat-card">
-          <div class="stat-label">24h Volume</div>
+          <div class="stat-label">24H Volume</div>
           <div class="stat-value" id="stat-vol">—</div>
           <div class="stat-sub">Across top 20 coins</div>
         </div>
@@ -49,7 +48,7 @@
           <div class="stat-sub">Bitcoin market share</div>
         </div>
         <div class="stat-card">
-          <div class="stat-label">Top Gainer 24h</div>
+          <div class="stat-label">Top Gainer 24H</div>
           <div class="stat-value" id="stat-gainer" style="color: var(--green)">
             —
           </div>
@@ -81,8 +80,8 @@
         <div class="filter-btns">
           <button class="filter-btn active" data-sort="rank">Rank</button>
           <button class="filter-btn" data-sort="price">Price</button>
-          <button class="filter-btn" data-sort="change">24h %</button>
-          <button class="filter-btn" data-sort="mcap">Mkt Cap</button>
+          <button class="filter-btn" data-sort="change">24H %</button>
+          <button class="filter-btn" data-sort="mcap">Market Cap</button>
         </div>
         <button class="watchlist-toggle" id="watchlist-btn">★ Watchlist</button>
       </div>
@@ -92,13 +91,13 @@
         <table>
           <thead>
             <tr>
-              <th>#</th>
+              <th>S.No.</th>
               <th>Coin</th>
               <th>Price (USD)</th>
-              <th>24h Change</th>
+              <th>24H Change</th>
               <th>Market Cap</th>
-              <th>24h Volume</th>
-              <th class="spark-cell">7d Chart</th>
+              <th>24H Volume</th>
+              <th class="spark-cell">7D Chart</th>
               <th>★</th>
             </tr>
           </thead>
@@ -107,7 +106,7 @@
               <td colspan="8">
                 <div class="loader-wrap">
                   <div class="loader"></div>
-                  <div class="loader-text">Fetching live data...</div>
+                  <div class="loader-text">Fetching live data....</div>
                 </div>
               </td>
             </tr>
@@ -118,8 +117,7 @@
 
     <footer>
       Data by
-      <a href="https://www.coingecko.com" target="_blank">CoinGecko API</a> ·
-      Auto-refreshes every 60s · Built with HTML/CSS/JS
+      <a href="https://www.coingecko.com" target="_blank">CoinGecko API</a>
     </footer>
   </body>
 </html>
